@@ -17,5 +17,6 @@ public class AppTest
     {
         assertTrue( true );
         System.out.println("Hello world, this is a jenkins based project");
+        System.out.println("So everytime, I need to write th code, and push it to Git, then it is still manaul work");
     }
 }
